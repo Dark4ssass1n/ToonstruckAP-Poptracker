@@ -1,0 +1,116 @@
+{
+    "shared_item_grid": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "vertical",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "0, 0",
+                        "h_alignment": "top",
+                        "item_size": "4, 4",
+                        "rows": [
+                            [
+                                "PalaceBedroomKey", "CostumeRentalVoucher", "MusicBox", "InkPad", "PortableHole"
+                            ],
+							[
+								"LeakyTankard", "GoldenWateringCan", "Fertilizer", "Weedkiller", "HunkOfMeat"         
+							],
+                            [
+                                "StuffedCat", "BarnGlue", "PianoKeys", "CottonCandy", "WACMEJumpingBeans"
+                            ],
+							[
+								"EnigmaBookOfInsolublePuzzles", "SquirrelMatingGuideBook", "FlyCostume", "HarlequinCostume", "RedHerring"
+							],
+                            [
+                                "Butter", "BreadDough", "ChurnatronCrank", "Mouse", "WineBottle"
+                            ],
+							[
+								"Magnet", "Mallet", "VultureFeather", "Plunger", "RubberGlove"
+							],
+							[
+								"CornCob", "Popcorn", "", "", ""
+							]
+                        ]
+                    }
+                ]
+            },
+			{
+				"type": "group",
+				"header": "Cutifier Items",
+				"item_h_alignment": "center",
+				"content": [
+				{
+					"type": "array",
+					"orientation": "vertical",
+					"margin": "0,0",
+					"content": [
+					{
+						"type": "itemgrid",
+						"item_margin": "0, 0",
+						"h-alignment": "center",
+						"item_size": "4, 4",
+						"rows": [
+						[
+							"", "BreadRoll", "", "ScarecrowsCloak", ""
+						],
+						[
+							"Pepper", "", "", "", "Stars"
+						],
+						[
+							"ArrowSign", "", "", "", "SoleTrophy"
+						],
+						[
+							"GoldChain", "", "", "", "Bells"
+						],
+						[
+							"", "Nuts", "GoldenBowlingPins", "Spit", ""
+						]
+					]
+				}
+			]
+			}
+			]
+			},
+			{
+				"type": "group",
+				"header": "Act 2 Items",
+				"item_h_alignment": "center",
+				"content": [
+				{
+					"type": "array",
+					"orientation": "vertical",
+					"margin": "0,0",
+					"content": [
+					{
+						"type": "itemgrid",
+						"item_margin": "0, 0",
+						"h-alignment": "left",
+						"item_size": "4, 4",
+						"rows": [
+							[
+								"PrisonMat", "CellKey", "TreasureChestKey", "ChloroformWipes", "PartyBalloon"
+							],
+							[
+								"StickOfTNT", "RoastTurkey", "PoolCue", "KnightsGauntlet", "CotterPin"
+							],
+							[
+								"CrystalShardYellow", "CrystalShardGreen", "CrystalShardBlue", "CrystalShardRed", "WarpDevice"
+							],
+							[
+								"Shades", "", "", "", ""
+							]
+						]
+					}
+				]
+				}
+				]
+			},
+        ]
+    }
+}

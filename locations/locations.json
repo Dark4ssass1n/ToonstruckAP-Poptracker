@@ -1,0 +1,467 @@
+[
+    {
+        "name": "Cutopia",
+        "children": [
+            {
+                "name": "King Hugh's Castle",
+                "sections": [
+                    {
+                        "name": "Castle Front Door: Palace Bedroom Key",
+                        "item_count": 1
+                    },
+					{
+						"name": "King Hugh's Bedroom: Costume Rental Voucher",
+						"access_rules": ["PalaceBedroomKey"],
+						"item_count": 1
+					},
+					{
+						"name": "King Hugh's Bedroom: Music Box",
+						"access_rules": ["PalaceBedroomKey"],
+						"item_count": 1
+					},
+					{
+						"name": "Trophy Room: Red Herring",
+						"access_rules": ["PalaceBedroomKey"],
+						"item_count": 1
+					},
+					{
+						"name": "Trophy Room: Golden Watering Can",
+						"access_rules": ["PalaceBedroomKey"],
+						"item_count": 1
+					},
+					{
+						"name": "Castle Entrance Hall: Stuffed Cat",
+						"access_rules": ["Spit"],
+						"item_count": 1
+					}
+					
+                ],
+                "map_locations": [
+                    {
+                        "map": "Overworld",
+						"shape": "sharp",
+                        "x": 1085,
+                        "y": 613
+                    }
+                ]
+            },
+            {
+                "name": "Cutopia Town",
+                "sections": [
+                    {
+                        "name": "Tavern: Leaky Tankard",
+                        "item_count": 1
+                    },
+					{
+						"name": "Tavern: Mouse",
+						"item_count": 1
+					},
+					{
+						"name": "Town Center: WACME Jumping Beans",
+						"item_count": 1
+					},
+					{
+						"name": "Bakery: Bread Dough",
+						"access_rules": ["Butter"],
+						"item_count": 1
+					},
+					{
+						"name": "Bakery: Piano Keys",
+						"item_count": 1
+					},
+					{
+						"name": "Costume Shop: Fly Costume",
+						"access_rules": ["CostumeRentalVoucher, MusicBox, InkPad"],
+						"item_count": 1
+					},
+					{
+						"name": "Costume Shop: Harlequin Costume",
+						"access_rules": ["CostumeRentalVoucher, MusicBox, InkPad"],
+						"item_count": 1
+					},
+					{
+						"name": "Costume Shop: Enigma - Book of Insoluble Puzzles",
+						"access_rules": ["SquirrelMatingGuideBook"],
+						"item_count": 1
+					},
+					{
+						"name": "Arcade: Gold Chain",
+						"item_count": 1
+					},
+					{
+						"name": "Arcade: Bells",
+						"access_rules": ["Mallet, GymTraining"],
+						"item_count": 1
+					},
+					{
+						"name": "Arcade: Wine Bottle",
+						"access_rules": ["Mallet, GymTraining"],
+						"item_count": 1
+					}
+                ],
+                "map_locations": [
+                    {
+                        "map": "Overworld",
+						"shape": "sharp",
+                        "x": 950,
+                        "y": 629
+                    }
+                ]
+            },
+			{
+				"name": "Meadow",
+				"sections": [
+					{
+						"name": "Meadow: Cotton Candy",
+						"access_rules": ["Popcorn"],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "Overworld",
+						"shape": "sharp",
+						"x": 740,
+						"y": 722
+					}
+				]
+			},
+			{
+				"name": "Scarecrow's Field",
+				"sections": [
+					{
+						"name": "Scarecrow's Field: Corn Cob",
+						"item_count": 1
+					},
+					{
+						"name": "Scarecrow's Field: Scarecrow's Cloak",
+						"access_rules": ["Mouse, Fertilizer, Butter, HarlequinCostume", "PortableHole, Butter, HarlequinCostume"],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "Overworld",
+						"shape": "sharp",
+						"x": 746,
+						"y": 597
+					}
+				]
+			},
+			{
+				"name": "Barn",
+				"sections": [
+					{
+						"name": "Barn (before): Fertilizer",
+						"access_rules": ["GoldenWateringCan"],
+						"item_count": 1
+					},
+					{
+						"name": "Barn (before): Churnatron Crank",
+						"access_rules": ["Magnet"],
+						"item_count": 1
+					},
+					{
+						"name": "Barn (before): Butter",
+						"access_rules": ["ChurnatronCrank"],
+						"item_count": 1
+					},
+					{
+						"name": "Barn (after): Weedkiller",
+						"access_rules": ["GoldenWateringCan"],
+						"item_count": 1
+					},
+					{
+						"name": "Barn (after): Barn Glue",
+						"access_rules": ["VultureFeather"],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "Overworld",
+						"shape": "sharp",
+						"x": 790,
+						"y": 553
+					}
+				]
+			},
+			{
+				"name": "Forest",
+				"sections": [
+					{
+						"name": "Forest: Nuts",
+						"access_rules": ["StuffedCat, BarnGlue, PianoKeys, CottonCandy, WACMEJumpingBeans"],
+						"item_count": 1
+					},
+					{
+						"name": "Forest: Pepper",
+						"access_rules": ["GoldenWateringCan, Weedkiller"],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "Overworld",
+						"shape": "sharp",
+						"x": 663,
+						"y": 626
+					}
+				]
+			}
+        ]
+    },
+	{
+		"name": "Zanydu",
+		"children": [
+			{
+				"name": "WACME",
+				"sections": [
+					{
+						"name": "WACME: Magnet",
+						"access_rules": ["Mouse, Fertilizer, WACMEJumpingBeans", "PortableHole, WACMEJumpingBeans"],
+						"item_count": 1
+					},
+					{
+						"name": "WACME: Mallet",
+						"access_rules": ["Mouse, Fertilizer, WACMEJumpingBeans", "PortableHole, WACMEJumpingBeans"],
+						"item_count": 1
+					},
+					{
+						"name": "WACME: Rubber Glove",
+						"access_rules": ["Mouse, Fertilizer, WACMEJumpingBeans", "PortableHole, WACMEJumpingBeans"],
+						"item_count": 1
+					},
+					{
+						"name": "WACME: Stars",
+						"access_rules": ["Mouse, Fertilizer", "PortableHole"],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "Overworld",
+						"shape": "sharp",
+						"x": 709,
+						"y": 381
+					}
+				]
+			},
+			{
+				"name": "Mountains Overlook",
+				"sections": [
+					{
+						"name": "Mountains Overlook: Vulture Feather",
+						"access_rules": ["Mouse, Fertilizer, HunkOfMeat, Weedkiller", "PortableHole, HunkOfMeat, Weedkiller"],
+						"item_count": 1
+					},
+					{
+						"name": "Mountains Overlook: Arrow Sign",
+						"access_rules": ["Mouse, Fertilizer, HunkOfMeat, Weedkiller", "PortableHole, HunkOfMeat, Weedkiller"],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "Overworld",
+						"shape": "sharp",
+						"x": 633,
+						"y": 327
+					}
+				]
+			},
+			{
+				"name": "Outhouse",
+				"sections": [
+					{
+						"name": "Outhouse: Sole Trophy",
+						"access_rules": ["Mouse, Fertilizer, RedHerring, Plunger", "PortableHole, RedHerring, Plunger"],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "Overworld",
+						"shape": "sharp",
+						"x": 662,
+						"y": 383
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "The Malevolands",
+		"children": [
+			{
+				"name": "B.B. Wolf's Den",
+				"sections": [
+					{
+						"name": "B.B. Wolf's Den: Bread Roll",
+						"access_rules": ["WineBottle, BreadDough"],
+						"item_count": 1
+					},
+					{
+						"name": "B.B. Wolf's Den: Spit",
+						"access_rules": ["WineBottle"],
+						"item_count": 1
+					},
+					{
+						"name": "B.B. Wolf's Den: Squirrel Mating Guide Book",
+						"access_rules": ["WineBottle"],
+						"item_count": 1
+					},
+					{
+						"name": "B.B. Wolf's Den: Popcorn",
+						"access_rules": ["WineBottle, CornCob"],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "Overworld",
+						"shape": "sharp",
+						"x": 552,
+						"y": 688
+					}
+				]
+			},
+			{
+				"name": "The Malevolands Town",
+				"sections": [
+					{
+						"name": "The Malevolands: Hunk of Meat",
+						"access_rules": ["WineBottle", "PortableHole"],
+						"item_count": 1
+					},
+					{
+						"name": "Seedy's Bowling: Golden Bowling Pins",
+						"access_rules": ["WineBottle, ScarecrowsCloak, BarnGlue", "PortableHole, ScarecrowsCloak, BarnGlue"],
+						"item_count": 1
+					},
+					{
+						"name": "Prison: Ink Pad",
+						"access_rules": ["WineBottle", "PortableHole"],
+						"item_count": 1
+					},
+					{
+						"name": "Prison: Portable Hole",
+						"access_rules": ["WineBottle", "PortableHole"],
+						"item_count": 1
+					},
+					{
+						"name": "R&D Workshop: Plunger",
+						"access_rules": ["WineBottle, EnigmaBookOfInsolublePuzzles", "PortableHole, EnigmaBookOfInsolublePuzzles"],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "Overworld",
+						"shape": "sharp",
+						"x": 365,
+						"y": 603
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "Count Nefarious Castle",
+		"children": [
+			{
+				"name": "Count Nefarious Castle",
+				"sections": [
+					{
+						"name": "Dungeon Cell: Prison Mat",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Dungeon Cell: Cell Key",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Dungeon Cell: Crystal Shard (Yellow)",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Castle 1st Floor Landing: Treasure Chest Key",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Castle 2nd Floor Landing: Crystal Shard (Green)",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Castle 2nd Floor Landing: Crystal Shard (Blue)",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Bathroom: Chloroform Wipes",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Spike's Room: Party Balloon",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll, ChloroformWipes"],
+						"item_count": 1
+					},
+					{
+						"name": "Spike's Room: Cotter Pin",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll, ChloroformWipes"],
+						"item_count": 1
+					},
+					{
+						"name": "Armory: Crystal Shard (Red)",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Armory: Stick of TNT",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Kitchen: Roast Turkey",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Rec Room: Pool Cue",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Knight's Hall: Knight's Gauntlet",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Study Room: Shades",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					},
+					{
+						"name": "Control Room: Warp Device",
+						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "Overworld",
+						"shape": "sharp",
+						"x": 68,
+						"y": 625
+					}
+				]
+			}
+		]
+	}
+]

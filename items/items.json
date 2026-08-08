@@ -1,0 +1,356 @@
+[
+    {
+        "name": "Arrow Sign",
+        "type": "toggle",
+        "img": "images/items/Arrow_Sign.png",
+        "codes": "ArrowSign"
+    },
+	{
+		"name": "Palace Bedroom Key",
+		"type": "toggle",
+		"img": "images/items/Palace_Bedroom_Key.png",
+		"codes": "PalaceBedroomKey"
+	},
+	{
+		"name": "Costume Rental Voucher",
+		"type": "toggle",
+		"img": "images/items/Costume_Rental_Voucher.png",
+		"codes": "CostumeRentalVoucher"
+	},
+	{
+		"name": "Music Box",
+		"type": "toggle",
+		"img": "images/items/Music_Box.png",
+		"codes": "MusicBox"
+	},
+	{
+		"name": "Red Herring",
+		"type": "toggle",
+		"img": "images/items/Red_Herring.png",
+		"codes": "RedHerring"
+	},
+	{
+		"name": "Golden Watering Can",
+		"type": "toggle",
+		"img": "images/items/Golden_Watering_Can.png",
+		"codes": "GoldenWateringCan"
+	},
+	{
+		"name": "Stuffed Cat",
+		"type": "toggle",
+		"img": "images/items/Stuffed_Cat.png",
+		"codes": "StuffedCat"
+	},
+	{
+		"name": "WACME Jumping Beans",
+		"type": "toggle",
+		"img": "images/items/WACME_Jumping_Beans.png",
+		"codes": "WACMEJumpingBeans"
+	},
+	{
+		"name": "Leaky Tankard",
+		"type": "toggle",
+		"img": "images/items/Leaky_Tankard.png",
+		"codes": "LeakyTankard"
+	},
+	{
+		"name": "Mouse",
+		"type": "toggle",
+		"img": "images/items/Mouse.png",
+		"codes": "Mouse"
+	},
+	{
+		"name": "Bread Dough",
+		"type": "toggle",
+		"img": "images/items/Bread_Dough.png",
+		"codes": "BreadDough"
+	},
+	{
+		"name": "Piano Keys",
+		"type": "toggle",
+		"img": "images/items/Piano_Keys.png",
+		"codes": "PianoKeys"
+	},
+	{
+		"name": "Fly Costume",
+		"type": "toggle",
+		"img": "images/items/Fly_Costume.png",
+		"codes": "FlyCostume"
+	},
+	{
+		"name": "Harlequin Costume",
+		"type": "toggle",
+		"img": "images/items/Harlequin_Costume.png",
+		"codes": "HarlequinCostume"
+	},
+	{
+		"name": "Enigma - Book of Insoluble Puzzles",
+		"type": "toggle",
+		"img": "images/items/Enigma_Book_of_Insoluble_Puzzles.png",
+		"codes": "EnigmaBookOfInsolublePuzzles"
+	},
+	{
+		"name": "Gold Chain",
+		"type": "toggle",
+		"img": "images/items/Gold_Chain.png",
+		"codes": "GoldChain"
+	},
+	{
+		"name": "Bells",
+		"type": "toggle",
+		"img": "images/items/Bells.png",
+		"codes": "Bells"
+	},
+	{
+		"name": "Wine Bottle",
+		"type": "toggle",
+		"img": "images/items/Wine_Bottle.png",
+		"codes": "WineBottle"
+	},
+	{
+		"name": "Fertilizer",
+		"type": "toggle",
+		"img": "images/items/Fertilizer.png",
+		"codes": "Fertilizer"
+	},
+	{
+		"name": "Churnatron Crank",
+		"type": "toggle",
+		"img": "images/items/Churnatron_Crank.png",
+		"codes": "ChurnatronCrank"
+	},
+	{
+		"name": "Butter",
+		"type": "toggle",
+		"img": "images/items/Butter.png",
+		"codes": "Butter"
+	},
+	{
+		"name": "Weedkiller",
+		"type": "toggle",
+		"img": "images/items/Weedkiller.png",
+		"codes": "Weedkiller"
+	},
+	{
+		"name": "Barn Glue",
+		"type": "toggle",
+		"img": "images/items/Barn_Glue.png",
+		"codes": "BarnGlue"
+	},
+	{
+		"name": "Cotton Candy",
+		"type": "toggle",
+		"img": "images/items/Cotton_Candy.png",
+		"codes": "CottonCandy"
+	},
+	{
+		"name": "Corn Cob",
+		"type": "toggle",
+		"img": "images/items/Corn_Cob.png",
+		"codes": "CornCob"
+	},
+	{
+		"name": "Scarecrow's Cloak",
+		"type": "toggle",
+		"img": "images/items/Scarecrow_s_Cloak.png",
+		"codes": "ScarecrowsCloak"
+	},
+	{
+		"name": "Nuts",
+		"type": "toggle",
+		"img": "images/items/Nuts.png",
+		"codes": "Nuts"
+	},
+	{
+		"name": "Pepper",
+		"type": "toggle",
+		"img": "images/items/Pepper.png",
+		"codes": "Pepper"
+	},
+	{
+		"name": "Magnet",
+		"type": "toggle",
+		"img": "images/items/Magnet.png",
+		"codes": "Magnet"
+	},
+	{
+		"name": "Mallet",
+		"type": "toggle",
+		"img": "images/items/Mallet.png",
+		"codes": "Mallet"
+	},
+	{
+		"name": "Rubber Glove",
+		"type": "toggle",
+		"img": "images/items/Rubber_Glove.png",
+		"codes": "RubberGlove"
+	},
+	{
+		"name": "Stars",
+		"type": "toggle",
+		"img": "images/items/Stars.png",
+		"codes": "Stars"
+	},
+	{
+		"name": "Vulture Feather",
+		"type": "toggle",
+		"img": "images/items/Vulture_Feather.png",
+		"codes": "VultureFeather"
+	},
+	{
+		"name": "Sole Trophy",
+		"type": "toggle",
+		"img": "images/items/Sole_Trophy.png",
+		"codes": "SoleTrophy"
+	},
+	{
+		"name": "Bread Roll",
+		"type": "toggle",
+		"img": "images/items/Bread_Roll.png",
+		"codes": "BreadRoll"
+	},
+	{
+		"name": "Spit",
+		"type": "toggle",
+		"img": "images/items/Spit.png",
+		"codes": "Spit"
+	},
+	{
+		"name": "Squirrel Mating Guide Book",
+		"type": "toggle",
+		"img": "images/items/Squirrel_Mating_Guide_Book.png",
+		"codes": "SquirrelMatingGuideBook"
+	},
+	{
+		"name": "Popcorn",
+		"type": "toggle",
+		"img": "images/items/Popcorn.png",
+		"codes": "Popcorn"
+	},
+	{
+		"name": "Hunk of Meat",
+		"type": "toggle",
+		"img": "images/items/Hunk_of_Meat.png",
+		"codes": "HunkOfMeat"
+	},
+	{
+		"name": "Golden Bowling Pins",
+		"type": "toggle",
+		"img": "images/items/Golden_Bowling_Pins.png",
+		"codes": "GoldenBowlingPins"
+	},
+	{
+		"name": "Ink Pad",
+		"type": "toggle",
+		"img": "images/items/Ink_Pad.png",
+		"codes": "InkPad"
+	},
+	{
+		"name": "Portable Hole",
+		"type": "toggle",
+		"img": "images/items/Portable_Hole.png",
+		"codes": "PortableHole"
+	},
+	{
+		"name": "Plunger",
+		"type": "toggle",
+		"img": "images/items/Plunger.png",
+		"codes": "Plunger"
+	},
+	{
+		"name": "Prison Mat",
+		"type": "toggle",
+		"img": "images/items/Prison_Mat.png",
+		"codes": "PrisonMat"
+	},
+	{
+		"name": "Crystal Shard (Yellow)",
+		"type": "toggle",
+		"img": "images/items/Crystal_Shard_Yellow.png",
+		"codes": "CrystalShardYellow"
+	},
+	{
+		"name": "Crystal Shard (Green)",
+		"type": "toggle",
+		"img": "images/items/Crystal_Shard_Green.png",
+		"codes": "CrystalShardGreen"
+	},
+	{
+		"name": "Crystal Shard (Blue)",
+		"type": "toggle",
+		"img": "images/items/Crystal_Shard_Blue.png",
+		"codes": "CrystalShardBlue"
+	},
+	{
+		"name": "Crystal Shard (Red)",
+		"type": "toggle",
+		"img": "images/items/Crystal_Shard_Red.png",
+		"codes": "CrystalShardRed"
+	},
+	{
+		"name": "Cell Key",
+		"type": "toggle",
+		"img": "images/items/Cell_Key.png",
+		"codes": "CellKey"
+	},
+	{
+		"name": "Treasure Chest Key",
+		"type": "toggle",
+		"img": "images/items/Treasure_Chest_Key.png",
+		"codes": "TreasureChestKey"
+	},
+	{
+		"name": "Chloroform Wipes",
+		"type": "toggle",
+		"img": "images/items/Chloroform_Wipes.png",
+		"codes": "ChloroformWipes"
+	},
+	{
+		"name": "Party Balloon",
+		"type": "toggle",
+		"img": "images/items/Party_Balloon.png",
+		"codes": "PartyBalloon"
+	},
+	{
+		"name": "Cotter Pin",
+		"type": "toggle",
+		"img": "images/items/Cotter_Pin.png",
+		"codes": "CotterPin"
+	},
+	{
+		"name": "Stick of TNT",
+		"type": "toggle",
+		"img": "images/items/Stick_of_TNT.png",
+		"codes": "StickOfTNT"
+	},
+	{
+		"name": "Roast Turkey",
+		"type": "toggle",
+		"img": "images/items/Roast_Turkey.png",
+		"codes": "RoastTurkey"
+	},
+	{
+		"name": "Pool Cue",
+		"type": "toggle",
+		"img": "images/items/Pool_Cue.png",
+		"codes": "PoolCue"
+	},
+	{
+		"name": "Knight's Gauntlet",
+		"type": "toggle",
+		"img": "images/items/Knight_s_Gauntlet.png",
+		"codes": "KnightsGauntlet"
+	},
+	{
+		"name": "Shades",
+		"type": "toggle",
+		"img": "images/items/Shades.png",
+		"codes": "Shades"
+	},
+	{
+		"name": "Warp Device",
+		"type": "toggle",
+		"img": "images/items/Warp_Device.png",
+		"codes": "WarpDevice"
+	}
+]
