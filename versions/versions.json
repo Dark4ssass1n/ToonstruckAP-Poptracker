@@ -2,11 +2,10 @@
   "versions": [
     {
       "package_version": "0.2",
-      "download_url": "https://github.com/Dark4ssass1n/ToonstruckAP-Poptracker/releases/download/0.2/ToonstruckAP-Poptracker-0.2.zip",
-      "sha256": "071d263303ae4b047adbeeec5c789a744dd17effe0f15f1078ffb88d77f7559f",
+      "download_url": "",
+      "sha256": "",
       "changelog": [
-        "Initial release with automatic update support.",
-        "Updated Toonstruck maps and checks."
+        
       ]
     }
   ]
