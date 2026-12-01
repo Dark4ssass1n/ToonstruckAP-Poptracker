@@ -1,38 +1,206 @@
 [
-    {
-        "name": "Overworld",
-        "location_size": 15,
-        "location_border_thickness": 1,
-        "img": "images/maps/Toonstruck-map.png"
-    },
-    {
-        "name": "",
-        "location_size": 7,
-        "location_border_thickness": 1,
-        "img": "images/maps/"
-    },
-    {
-        "name": "",
-        "location_size": 7,
-        "location_border_thickness": 1,
-        "img": "images/maps/"
-    },
-    {
-        "name": "",
-        "location_size": 7,
-        "location_border_thickness": 1,
-        "img": "images/maps/"
-    },
-    {
-        "name": "",
-        "location_size": 7,
-        "location_border_thickness": 1,
-        "img": "images/maps/"
-    },
-    {
-        "name": "",
-        "location_size": 7,
-        "location_border_thickness": 1,
-        "img": "images/maps/"
-    }
+  {
+    "name": "Overworld",
+    "location_size": 15,
+    "location_border_thickness": 1,
+    "img": "images/maps/Toonstruck-map.png"
+  },
+  {
+    "name": "Castle Front Door",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Castle-Front-Door.jpg"
+  },
+  {
+    "name": "Castle Entrance Hall",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Castle-Entrance-Hall.jpg"
+  },
+  {
+    "name": "King Hugh's Bedroom",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/King-Hugh-s-Bedroom.jpg"
+  },
+  {
+    "name": "Trophy Room",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Trophy-Room.jpg"
+  },
+  {
+    "name": "Town Center",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Town-Center.jpg"
+  },
+  {
+    "name": "Tavern",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Tavern.jpg"
+  },
+  {
+    "name": "Bakery",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Bakery.jpg"
+  },
+  {
+    "name": "Costume Shop",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Costume-Shop.jpg"
+  },
+  {
+    "name": "Arcade",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Arcade.jpg"
+  },
+  {
+    "name": "Meadow",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Meadow.jpg"
+  },
+  {
+    "name": "Scarecrow's Field",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Scarecrow-s-Field.jpg"
+  },
+  {
+    "name": "Barn (before)",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Barn-before.jpg"
+  },
+  {
+    "name": "Barn (after)",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Barn-after.jpg"
+  },
+  {
+    "name": "Forest",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Forest.jpg"
+  },
+  {
+    "name": "Outhouse",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Outhouse.jpg"
+  },
+  {
+    "name": "Mountains Overlook",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Mountains-Overlook.jpg"
+  },
+  {
+    "name": "WACME",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/WACME.jpg"
+  },
+  {
+    "name": "B.B. Wolf's Den",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/B-B-Wolf-s-Den.jpg"
+  },
+  {
+    "name": "The Malevolands",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/The-Malevolands.jpg"
+  },
+  {
+    "name": "Seedy's Bowling",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Seedy-s-Bowling.jpg"
+  },
+  {
+    "name": "Prison",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Prison.jpg"
+  },
+  {
+    "name": "R&D Workshop",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/R-D-Workshop.jpg"
+  },
+  {
+    "name": "Dungeon Cell",
+    "location_size": 25,
+    "location_border_thickness": 1,
+    "img": "images/maps/Dungeon-Cell.jpg"
+  },
+  {
+    "name": "Castle 1st Floor Landing",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Castle-1st-Floor-Landing.jpg"
+  },
+  {
+    "name": "Castle 2nd Floor Landing",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Castle-2nd-Floor-Landing.jpg"
+  },
+  {
+    "name": "Bathroom",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Bathroom.jpg"
+  },
+  {
+    "name": "Spike's Room",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Spike-s-Room.jpg"
+  },
+  {
+    "name": "Armory",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Armory.jpg"
+  },
+  {
+    "name": "Kitchen",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Kitchen.jpg"
+  },
+  {
+    "name": "Rec Room",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Rec-Room.jpg"
+  },
+  {
+    "name": "Knight's Hall",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Knight-s-Hall.jpg"
+  },
+  {
+    "name": "Study Room",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Study-Room.jpg"
+  },
+  {
+    "name": "Control Room",
+    "location_size": 20,
+    "location_border_thickness": 1,
+    "img": "images/maps/Control-Room.jpg"
+  }
 ]

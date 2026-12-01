@@ -1,39 +1,387 @@
-﻿{    "tracker_default": {
-        "type": "container",
-        "background": "#000000",
-        "content": {
-            "type": "dock",
-            "dropshadow": true,
-            "content": [
-                {
-                    "type": "dock",
-                    "dock": "left",
-                    "v_alignment": "stretch",
-                    "content": [
-                        {
-                            "type": "group",
-                            "header": "Act 1 Items",
-                            "dock": "top",
-                            "content": {
-                                "type": "layout",
-                                "key": "shared_item_grid"
-                            }
-                        }
-                    ]
-                },
-                {
-                    "type": "tabbed",
-                    "tabs": [
-                        {
-                            "title": "Overworld",
-                            "content": {
-                                "type": "map",
-                                "maps": ["Overworld"]
-                            }
-                        }
-                    ]
-                }
-            ]
+{
+  "tracker_default": {
+    "type": "container",
+    "background": "#000000",
+    "content": {
+      "type": "dock",
+      "dropshadow": true,
+      "content": [
+        {
+          "type": "dock",
+          "dock": "left",
+          "v_alignment": "stretch",
+          "content": [
+            {
+              "type": "group",
+              "header": "Act 1 Items",
+              "dock": "top",
+              "content": {
+                "type": "layout",
+                "key": "shared_item_grid"
+              }
+            }
+          ]
+        },
+        {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Overworld",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "Overworld"
+                ]
+              }
+            },
+            {
+              "title": "King Hugh's Castle",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Castle Front Door",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Castle Front Door"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Castle Entrance Hall",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Castle Entrance Hall"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "King Hugh's Bedroom",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "King Hugh's Bedroom"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Trophy Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Trophy Room"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Cutopia Town",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Town Center",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Town Center"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Tavern",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Tavern"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Bakery",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Bakery"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Costume Shop",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Costume Shop"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Arcade",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Arcade"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Meadow",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "Meadow"
+                ]
+              }
+            },
+            {
+              "title": "Scarecrow's Field",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "Scarecrow's Field"
+                ]
+              }
+            },
+            {
+              "title": "Barn",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Barn (before)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Barn (before)"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Barn (after)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Barn (after)"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Forest",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "Forest"
+                ]
+              }
+            },
+            {
+              "title": "Zanydu",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Outhouse",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Outhouse"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Mountains Overlook",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Mountains Overlook"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "WACME",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "WACME"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "B.B. Wolf's Den",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "B.B. Wolf's Den"
+                ]
+              }
+            },
+            {
+              "title": "The Malevolands Town",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "The Malevolands",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "The Malevolands"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Seedy's Bowling",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Seedy's Bowling"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Prison",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Prison"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "R&D Workshop",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "R&D Workshop"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Count Nefarious Castle",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Dungeon Cell",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Dungeon Cell"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Castle 1st Floor Landing",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Castle 1st Floor Landing"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Castle 2nd Floor Landing",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Castle 2nd Floor Landing"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Bathroom",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Bathroom"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Spike's Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Spike's Room"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Armory",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Armory"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Kitchen",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Kitchen"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Rec Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Rec Room"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Knight's Hall",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Knight's Hall"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Study Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Study Room"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Control Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Control Room"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
         }
+      ]
     }
+  }
 }

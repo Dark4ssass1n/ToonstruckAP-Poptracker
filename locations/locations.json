@@ -1,467 +1,1863 @@
 [
-    {
-        "name": "Cutopia",
+  {
+    "name": "Cutopia",
+    "children": [
+      {
+        "name": "King Hugh's Castle",
+        "sections": [
+          {
+            "ref": "Cutopia/King Hugh's Castle/Castle Front Door/Castle Front Door: Palace Bedroom Key/Castle Front Door: Palace Bedroom Key"
+          },
+          {
+            "ref": "Cutopia/King Hugh's Castle/King Hugh's Bedroom/King Hugh's Bedroom: Costume Rental Voucher/King Hugh's Bedroom: Costume Rental Voucher"
+          },
+          {
+            "ref": "Cutopia/King Hugh's Castle/King Hugh's Bedroom/King Hugh's Bedroom: Music Box/King Hugh's Bedroom: Music Box"
+          },
+          {
+            "ref": "Cutopia/King Hugh's Castle/Trophy Room/Trophy Room: Red Herring/Trophy Room: Red Herring"
+          },
+          {
+            "ref": "Cutopia/King Hugh's Castle/Trophy Room/Trophy Room: Golden Watering Can/Trophy Room: Golden Watering Can"
+          },
+          {
+            "ref": "Cutopia/King Hugh's Castle/Castle Entrance Hall/Castle Entrance Hall: Stuffed Cat/Castle Entrance Hall: Stuffed Cat"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 1085,
+            "y": 613
+          }
+        ],
         "children": [
-            {
-                "name": "King Hugh's Castle",
+          {
+            "name": "Castle Front Door",
+            "sections": [
+              {
+                "ref": "Cutopia/King Hugh's Castle/Castle Front Door/Castle Front Door: Palace Bedroom Key/Castle Front Door: Palace Bedroom Key"
+              }
+            ],
+            "children": [
+              {
+                "name": "Castle Front Door: Palace Bedroom Key",
                 "sections": [
-                    {
-                        "name": "Castle Front Door: Palace Bedroom Key",
-                        "item_count": 1
-                    },
-					{
-						"name": "King Hugh's Bedroom: Costume Rental Voucher",
-						"access_rules": ["PalaceBedroomKey"],
-						"item_count": 1
-					},
-					{
-						"name": "King Hugh's Bedroom: Music Box",
-						"access_rules": ["PalaceBedroomKey"],
-						"item_count": 1
-					},
-					{
-						"name": "Trophy Room: Red Herring",
-						"access_rules": ["PalaceBedroomKey"],
-						"item_count": 1
-					},
-					{
-						"name": "Trophy Room: Golden Watering Can",
-						"access_rules": ["PalaceBedroomKey"],
-						"item_count": 1
-					},
-					{
-						"name": "Castle Entrance Hall: Stuffed Cat",
-						"access_rules": ["Spit"],
-						"item_count": 1
-					}
-					
+                  {
+                    "name": "Castle Front Door: Palace Bedroom Key",
+                    "item_count": 1
+                  }
                 ],
                 "map_locations": [
-                    {
-                        "map": "Overworld",
-						"shape": "sharp",
-                        "x": 1085,
-                        "y": 613
-                    }
+                  {
+                    "map": "Castle Front Door",
+                    "shape": "sharp",
+                    "x": 721,
+                    "y": 753
+                  }
                 ]
-            },
-            {
-                "name": "Cutopia Town",
+              }
+            ]
+          },
+          {
+            "name": "Castle Entrance Hall",
+            "sections": [
+              {
+                "ref": "Cutopia/King Hugh's Castle/Castle Entrance Hall/Castle Entrance Hall: Stuffed Cat/Castle Entrance Hall: Stuffed Cat"
+              }
+            ],
+            "children": [
+              {
+                "name": "Castle Entrance Hall: Stuffed Cat",
                 "sections": [
-                    {
-                        "name": "Tavern: Leaky Tankard",
-                        "item_count": 1
-                    },
-					{
-						"name": "Tavern: Mouse",
-						"item_count": 1
-					},
-					{
-						"name": "Town Center: WACME Jumping Beans",
-						"item_count": 1
-					},
-					{
-						"name": "Bakery: Bread Dough",
-						"access_rules": ["Butter"],
-						"item_count": 1
-					},
-					{
-						"name": "Bakery: Piano Keys",
-						"item_count": 1
-					},
-					{
-						"name": "Costume Shop: Fly Costume",
-						"access_rules": ["CostumeRentalVoucher, MusicBox, InkPad"],
-						"item_count": 1
-					},
-					{
-						"name": "Costume Shop: Harlequin Costume",
-						"access_rules": ["CostumeRentalVoucher, MusicBox, InkPad"],
-						"item_count": 1
-					},
-					{
-						"name": "Costume Shop: Enigma - Book of Insoluble Puzzles",
-						"access_rules": ["SquirrelMatingGuideBook"],
-						"item_count": 1
-					},
-					{
-						"name": "Arcade: Gold Chain",
-						"item_count": 1
-					},
-					{
-						"name": "Arcade: Bells",
-						"access_rules": ["Mallet, GymTraining"],
-						"item_count": 1
-					},
-					{
-						"name": "Arcade: Wine Bottle",
-						"access_rules": ["Mallet, GymTraining"],
-						"item_count": 1
-					}
+                  {
+                    "name": "Castle Entrance Hall: Stuffed Cat",
+                    "access_rules": [
+                      "Spit"
+                    ],
+                    "item_count": 1
+                  }
                 ],
                 "map_locations": [
-                    {
-                        "map": "Overworld",
-						"shape": "sharp",
-                        "x": 950,
-                        "y": 629
-                    }
+                  {
+                    "map": "Castle Entrance Hall",
+                    "shape": "sharp",
+                    "x": 787,
+                    "y": 491
+                  }
                 ]
-            },
-			{
-				"name": "Meadow",
-				"sections": [
-					{
-						"name": "Meadow: Cotton Candy",
-						"access_rules": ["Popcorn"],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Overworld",
-						"shape": "sharp",
-						"x": 740,
-						"y": 722
-					}
-				]
-			},
-			{
-				"name": "Scarecrow's Field",
-				"sections": [
-					{
-						"name": "Scarecrow's Field: Corn Cob",
-						"item_count": 1
-					},
-					{
-						"name": "Scarecrow's Field: Scarecrow's Cloak",
-						"access_rules": ["Mouse, Fertilizer, Butter, HarlequinCostume", "PortableHole, Butter, HarlequinCostume"],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Overworld",
-						"shape": "sharp",
-						"x": 746,
-						"y": 597
-					}
-				]
-			},
-			{
-				"name": "Barn",
-				"sections": [
-					{
-						"name": "Barn (before): Fertilizer",
-						"access_rules": ["GoldenWateringCan"],
-						"item_count": 1
-					},
-					{
-						"name": "Barn (before): Churnatron Crank",
-						"access_rules": ["Magnet"],
-						"item_count": 1
-					},
-					{
-						"name": "Barn (before): Butter",
-						"access_rules": ["ChurnatronCrank"],
-						"item_count": 1
-					},
-					{
-						"name": "Barn (after): Weedkiller",
-						"access_rules": ["GoldenWateringCan"],
-						"item_count": 1
-					},
-					{
-						"name": "Barn (after): Barn Glue",
-						"access_rules": ["VultureFeather"],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Overworld",
-						"shape": "sharp",
-						"x": 790,
-						"y": 553
-					}
-				]
-			},
-			{
-				"name": "Forest",
-				"sections": [
-					{
-						"name": "Forest: Nuts",
-						"access_rules": ["StuffedCat, BarnGlue, PianoKeys, CottonCandy, WACMEJumpingBeans"],
-						"item_count": 1
-					},
-					{
-						"name": "Forest: Pepper",
-						"access_rules": ["GoldenWateringCan, Weedkiller"],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Overworld",
-						"shape": "sharp",
-						"x": 663,
-						"y": 626
-					}
-				]
-			}
+              }
+            ]
+          },
+          {
+            "name": "King Hugh's Bedroom",
+            "sections": [
+              {
+                "ref": "Cutopia/King Hugh's Castle/King Hugh's Bedroom/King Hugh's Bedroom: Costume Rental Voucher/King Hugh's Bedroom: Costume Rental Voucher"
+              },
+              {
+                "ref": "Cutopia/King Hugh's Castle/King Hugh's Bedroom/King Hugh's Bedroom: Music Box/King Hugh's Bedroom: Music Box"
+              }
+            ],
+            "children": [
+              {
+                "name": "King Hugh's Bedroom: Costume Rental Voucher",
+                "sections": [
+                  {
+                    "name": "King Hugh's Bedroom: Costume Rental Voucher",
+                    "access_rules": [
+                      "PalaceBedroomKey"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "King Hugh's Bedroom",
+                    "shape": "sharp",
+                    "x": 122,
+                    "y": 374
+                  }
+                ]
+              },
+              {
+                "name": "King Hugh's Bedroom: Music Box",
+                "sections": [
+                  {
+                    "name": "King Hugh's Bedroom: Music Box",
+                    "access_rules": [
+                      "PalaceBedroomKey"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "King Hugh's Bedroom",
+                    "shape": "sharp",
+                    "x": 1113,
+                    "y": 591
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Trophy Room",
+            "sections": [
+              {
+                "ref": "Cutopia/King Hugh's Castle/Trophy Room/Trophy Room: Red Herring/Trophy Room: Red Herring"
+              },
+              {
+                "ref": "Cutopia/King Hugh's Castle/Trophy Room/Trophy Room: Golden Watering Can/Trophy Room: Golden Watering Can"
+              }
+            ],
+            "children": [
+              {
+                "name": "Trophy Room: Red Herring",
+                "sections": [
+                  {
+                    "name": "Trophy Room: Red Herring",
+                    "access_rules": [
+                      "PalaceBedroomKey"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Trophy Room",
+                    "shape": "sharp",
+                    "x": 602,
+                    "y": 275
+                  }
+                ]
+              },
+              {
+                "name": "Trophy Room: Golden Watering Can",
+                "sections": [
+                  {
+                    "name": "Trophy Room: Golden Watering Can",
+                    "access_rules": [
+                      "PalaceBedroomKey"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Trophy Room",
+                    "shape": "sharp",
+                    "x": 824,
+                    "y": 278
+                  }
+                ]
+              }
+            ]
+          }
         ]
-    },
-	{
-		"name": "Zanydu",
-		"children": [
-			{
-				"name": "WACME",
-				"sections": [
-					{
-						"name": "WACME: Magnet",
-						"access_rules": ["Mouse, Fertilizer, WACMEJumpingBeans", "PortableHole, WACMEJumpingBeans"],
-						"item_count": 1
-					},
-					{
-						"name": "WACME: Mallet",
-						"access_rules": ["Mouse, Fertilizer, WACMEJumpingBeans", "PortableHole, WACMEJumpingBeans"],
-						"item_count": 1
-					},
-					{
-						"name": "WACME: Rubber Glove",
-						"access_rules": ["Mouse, Fertilizer, WACMEJumpingBeans", "PortableHole, WACMEJumpingBeans"],
-						"item_count": 1
-					},
-					{
-						"name": "WACME: Stars",
-						"access_rules": ["Mouse, Fertilizer", "PortableHole"],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Overworld",
-						"shape": "sharp",
-						"x": 709,
-						"y": 381
-					}
-				]
-			},
-			{
-				"name": "Mountains Overlook",
-				"sections": [
-					{
-						"name": "Mountains Overlook: Vulture Feather",
-						"access_rules": ["Mouse, Fertilizer, HunkOfMeat, Weedkiller", "PortableHole, HunkOfMeat, Weedkiller"],
-						"item_count": 1
-					},
-					{
-						"name": "Mountains Overlook: Arrow Sign",
-						"access_rules": ["Mouse, Fertilizer, HunkOfMeat, Weedkiller", "PortableHole, HunkOfMeat, Weedkiller"],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Overworld",
-						"shape": "sharp",
-						"x": 633,
-						"y": 327
-					}
-				]
-			},
-			{
-				"name": "Outhouse",
-				"sections": [
-					{
-						"name": "Outhouse: Sole Trophy",
-						"access_rules": ["Mouse, Fertilizer, RedHerring, Plunger", "PortableHole, RedHerring, Plunger"],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Overworld",
-						"shape": "sharp",
-						"x": 662,
-						"y": 383
-					}
-				]
-			}
-		]
-	},
-	{
-		"name": "The Malevolands",
-		"children": [
-			{
-				"name": "B.B. Wolf's Den",
-				"sections": [
-					{
-						"name": "B.B. Wolf's Den: Bread Roll",
-						"access_rules": ["WineBottle, BreadDough"],
-						"item_count": 1
-					},
-					{
-						"name": "B.B. Wolf's Den: Spit",
-						"access_rules": ["WineBottle"],
-						"item_count": 1
-					},
-					{
-						"name": "B.B. Wolf's Den: Squirrel Mating Guide Book",
-						"access_rules": ["WineBottle"],
-						"item_count": 1
-					},
-					{
-						"name": "B.B. Wolf's Den: Popcorn",
-						"access_rules": ["WineBottle, CornCob"],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Overworld",
-						"shape": "sharp",
-						"x": 552,
-						"y": 688
-					}
-				]
-			},
-			{
-				"name": "The Malevolands Town",
-				"sections": [
-					{
-						"name": "The Malevolands: Hunk of Meat",
-						"access_rules": ["WineBottle", "PortableHole"],
-						"item_count": 1
-					},
-					{
-						"name": "Seedy's Bowling: Golden Bowling Pins",
-						"access_rules": ["WineBottle, ScarecrowsCloak, BarnGlue", "PortableHole, ScarecrowsCloak, BarnGlue"],
-						"item_count": 1
-					},
-					{
-						"name": "Prison: Ink Pad",
-						"access_rules": ["WineBottle", "PortableHole"],
-						"item_count": 1
-					},
-					{
-						"name": "Prison: Portable Hole",
-						"access_rules": ["WineBottle", "PortableHole"],
-						"item_count": 1
-					},
-					{
-						"name": "R&D Workshop: Plunger",
-						"access_rules": ["WineBottle, EnigmaBookOfInsolublePuzzles", "PortableHole, EnigmaBookOfInsolublePuzzles"],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Overworld",
-						"shape": "sharp",
-						"x": 365,
-						"y": 603
-					}
-				]
-			}
-		]
-	},
-	{
-		"name": "Count Nefarious Castle",
-		"children": [
-			{
-				"name": "Count Nefarious Castle",
-				"sections": [
-					{
-						"name": "Dungeon Cell: Prison Mat",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Dungeon Cell: Cell Key",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Dungeon Cell: Crystal Shard (Yellow)",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Castle 1st Floor Landing: Treasure Chest Key",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Castle 2nd Floor Landing: Crystal Shard (Green)",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Castle 2nd Floor Landing: Crystal Shard (Blue)",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Bathroom: Chloroform Wipes",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Spike's Room: Party Balloon",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll, ChloroformWipes"],
-						"item_count": 1
-					},
-					{
-						"name": "Spike's Room: Cotter Pin",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll, ChloroformWipes"],
-						"item_count": 1
-					},
-					{
-						"name": "Armory: Crystal Shard (Red)",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Armory: Stick of TNT",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Kitchen: Roast Turkey",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Rec Room: Pool Cue",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Knight's Hall: Knight's Gauntlet",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Study Room: Shades",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					},
-					{
-						"name": "Control Room: Warp Device",
-						"access_rules": ["ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Overworld",
-						"shape": "sharp",
-						"x": 68,
-						"y": 625
-					}
-				]
-			}
-		]
-	}
+      },
+      {
+        "name": "Cutopia Town",
+        "sections": [
+          {
+            "ref": "Cutopia/Cutopia Town/Tavern/Tavern: Leaky Tankard/Tavern: Leaky Tankard"
+          },
+          {
+            "ref": "Cutopia/Cutopia Town/Tavern/Tavern: Mouse/Tavern: Mouse"
+          },
+          {
+            "ref": "Cutopia/Cutopia Town/Town Center/Town Center: WACME Jumping Beans/Town Center: WACME Jumping Beans"
+          },
+          {
+            "ref": "Cutopia/Cutopia Town/Bakery/Bakery: Bread Dough/Bakery: Bread Dough"
+          },
+          {
+            "ref": "Cutopia/Cutopia Town/Bakery/Bakery: Piano Keys/Bakery: Piano Keys"
+          },
+          {
+            "ref": "Cutopia/Cutopia Town/Costume Shop/Costume Shop: Fly Costume/Costume Shop: Fly Costume"
+          },
+          {
+            "ref": "Cutopia/Cutopia Town/Costume Shop/Costume Shop: Harlequin Costume/Costume Shop: Harlequin Costume"
+          },
+          {
+            "ref": "Cutopia/Cutopia Town/Costume Shop/Costume Shop: Enigma - Book of Insoluble Puzzles/Costume Shop: Enigma - Book of Insoluble Puzzles"
+          },
+          {
+            "ref": "Cutopia/Cutopia Town/Arcade/Arcade: Gold Chain/Arcade: Gold Chain"
+          },
+          {
+            "ref": "Cutopia/Cutopia Town/Arcade/Arcade: Bells/Arcade: Bells"
+          },
+          {
+            "ref": "Cutopia/Cutopia Town/Arcade/Arcade: Wine Bottle/Arcade: Wine Bottle"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 950,
+            "y": 629
+          }
+        ],
+        "children": [
+          {
+            "name": "Town Center",
+            "sections": [
+              {
+                "ref": "Cutopia/Cutopia Town/Town Center/Town Center: WACME Jumping Beans/Town Center: WACME Jumping Beans"
+              }
+            ],
+            "children": [
+              {
+                "name": "Town Center: WACME Jumping Beans",
+                "sections": [
+                  {
+                    "name": "Town Center: WACME Jumping Beans",
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Town Center",
+                    "shape": "sharp",
+                    "x": 375,
+                    "y": 697
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Tavern",
+            "sections": [
+              {
+                "ref": "Cutopia/Cutopia Town/Tavern/Tavern: Leaky Tankard/Tavern: Leaky Tankard"
+              },
+              {
+                "ref": "Cutopia/Cutopia Town/Tavern/Tavern: Mouse/Tavern: Mouse"
+              }
+            ],
+            "children": [
+              {
+                "name": "Tavern: Leaky Tankard",
+                "sections": [
+                  {
+                    "name": "Tavern: Leaky Tankard",
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Tavern",
+                    "shape": "sharp",
+                    "x": 283,
+                    "y": 797
+                  }
+                ]
+              },
+              {
+                "name": "Tavern: Mouse",
+                "sections": [
+                  {
+                    "name": "Tavern: Mouse",
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Tavern",
+                    "shape": "sharp",
+                    "x": 820,
+                    "y": 501
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Bakery",
+            "sections": [
+              {
+                "ref": "Cutopia/Cutopia Town/Bakery/Bakery: Bread Dough/Bakery: Bread Dough"
+              },
+              {
+                "ref": "Cutopia/Cutopia Town/Bakery/Bakery: Piano Keys/Bakery: Piano Keys"
+              }
+            ],
+            "children": [
+              {
+                "name": "Bakery: Bread Dough",
+                "sections": [
+                  {
+                    "name": "Bakery: Bread Dough",
+                    "item_count": 1,
+                    "access_rules": [
+                      "Butter"
+                    ]
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Bakery",
+                    "shape": "sharp",
+                    "x": 618,
+                    "y": 558
+                  }
+                ]
+              },
+              {
+                "name": "Bakery: Piano Keys",
+                "sections": [
+                  {
+                    "name": "Bakery: Piano Keys",
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Bakery",
+                    "shape": "sharp",
+                    "x": 726,
+                    "y": 456
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Costume Shop",
+            "sections": [
+              {
+                "ref": "Cutopia/Cutopia Town/Costume Shop/Costume Shop: Fly Costume/Costume Shop: Fly Costume"
+              },
+              {
+                "ref": "Cutopia/Cutopia Town/Costume Shop/Costume Shop: Harlequin Costume/Costume Shop: Harlequin Costume"
+              },
+              {
+                "ref": "Cutopia/Cutopia Town/Costume Shop/Costume Shop: Enigma - Book of Insoluble Puzzles/Costume Shop: Enigma - Book of Insoluble Puzzles"
+              }
+            ],
+            "children": [
+              {
+                "name": "Costume Shop: Fly Costume",
+                "sections": [
+                  {
+                    "name": "Costume Shop: Fly Costume",
+                    "item_count": 1,
+                    "access_rules": [
+                      "CostumeRentalVoucher, MusicBox, InkPad"
+                    ]
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Costume Shop",
+                    "shape": "sharp",
+                    "x": 160,
+                    "y": 150
+                  }
+                ]
+              },
+              {
+                "name": "Costume Shop: Harlequin Costume",
+                "sections": [
+                  {
+                    "name": "Costume Shop: Harlequin Costume",
+                    "item_count": 1,
+                    "access_rules": [
+                      "CostumeRentalVoucher, MusicBox, InkPad"
+                    ]
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Costume Shop",
+                    "shape": "sharp",
+                    "x": 350,
+                    "y": 150
+                  }
+                ]
+              },
+              {
+                "name": "Costume Shop: Enigma - Book of Insoluble Puzzles",
+                "sections": [
+                  {
+                    "name": "Costume Shop: Enigma - Book of Insoluble Puzzles",
+                    "item_count": 1,
+                    "access_rules": [
+                      "SquirrelMatingGuideBook"
+                    ]
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Costume Shop",
+                    "shape": "sharp",
+                    "x": 540,
+                    "y": 150
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Arcade",
+            "sections": [
+              {
+                "ref": "Cutopia/Cutopia Town/Arcade/Arcade: Gold Chain/Arcade: Gold Chain"
+              },
+              {
+                "ref": "Cutopia/Cutopia Town/Arcade/Arcade: Bells/Arcade: Bells"
+              },
+              {
+                "ref": "Cutopia/Cutopia Town/Arcade/Arcade: Wine Bottle/Arcade: Wine Bottle"
+              }
+            ],
+            "children": [
+              {
+                "name": "Arcade: Gold Chain",
+                "sections": [
+                  {
+                    "name": "Arcade: Gold Chain",
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Arcade",
+                    "shape": "sharp",
+                    "x": 160,
+                    "y": 150
+                  }
+                ]
+              },
+              {
+                "name": "Arcade: Bells",
+                "sections": [
+                  {
+                    "name": "Arcade: Bells",
+                    "item_count": 1,
+                    "access_rules": [
+                      "Mallet, GymTraining"
+                    ]
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Arcade",
+                    "shape": "sharp",
+                    "x": 350,
+                    "y": 150
+                  }
+                ]
+              },
+              {
+                "name": "Arcade: Wine Bottle",
+                "sections": [
+                  {
+                    "name": "Arcade: Wine Bottle",
+                    "item_count": 1,
+                    "access_rules": [
+                      "Mallet, GymTraining"
+                    ]
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Arcade",
+                    "shape": "sharp",
+                    "x": 540,
+                    "y": 150
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Meadow",
+        "sections": [
+          {
+            "ref": "Cutopia/Meadow/Meadow: Cotton Candy/Meadow: Cotton Candy"
+          }
+        ],
+        "children": [
+          {
+            "name": "Meadow: Cotton Candy",
+            "sections": [
+              {
+                "name": "Meadow: Cotton Candy",
+                "access_rules": [
+                  "Popcorn"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Meadow",
+                "shape": "sharp",
+                "x": 622,
+                "y": 714
+              }
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 740,
+            "y": 722
+          }
+        ]
+      },
+      {
+        "name": "Scarecrow's Field",
+        "sections": [
+          {
+            "ref": "Cutopia/Scarecrow's Field/Scarecrow's Field: Corn Cob/Scarecrow's Field: Corn Cob"
+          },
+          {
+            "ref": "Cutopia/Scarecrow's Field/Scarecrow's Field: Scarecrow's Cloak/Scarecrow's Field: Scarecrow's Cloak"
+          }
+        ],
+        "children": [
+          {
+            "name": "Scarecrow's Field: Corn Cob",
+            "sections": [
+              {
+                "name": "Scarecrow's Field: Corn Cob",
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Scarecrow's Field",
+                "shape": "sharp",
+                "x": 311,
+                "y": 468
+              },
+              {
+                "map": "Scarecrow's Field",
+                "shape": "sharp",
+                "x": 1426,
+                "y": 902
+              }
+            ]
+          },
+          {
+            "name": "Scarecrow's Field: Scarecrow's Cloak",
+            "sections": [
+              {
+                "name": "Scarecrow's Field: Scarecrow's Cloak",
+                "access_rules": [
+                  "Mouse, Fertilizer, Butter, HarlequinCostume",
+                  "PortableHole, Butter, HarlequinCostume"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Scarecrow's Field",
+                "shape": "sharp",
+                "x": 130,
+                "y": 535
+              }
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 746,
+            "y": 597
+          }
+        ]
+      },
+      {
+        "name": "Barn",
+        "sections": [
+          {
+            "ref": "Cutopia/Barn/Barn (before)/Barn (before): Fertilizer/Barn (before): Fertilizer"
+          },
+          {
+            "ref": "Cutopia/Barn/Barn (before)/Barn (before): Churnatron Crank/Barn (before): Churnatron Crank"
+          },
+          {
+            "ref": "Cutopia/Barn/Barn (before)/Barn (before): Butter/Barn (before): Butter"
+          },
+          {
+            "ref": "Cutopia/Barn/Barn (after)/Barn (after): Weedkiller/Barn (after): Weedkiller"
+          },
+          {
+            "ref": "Cutopia/Barn/Barn (after)/Barn (after): Barn Glue/Barn (after): Barn Glue"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 790,
+            "y": 553
+          }
+        ],
+        "children": [
+          {
+            "name": "Barn (before)",
+            "sections": [
+              {
+                "ref": "Cutopia/Barn/Barn (before)/Barn (before): Fertilizer/Barn (before): Fertilizer"
+              },
+              {
+                "ref": "Cutopia/Barn/Barn (before)/Barn (before): Churnatron Crank/Barn (before): Churnatron Crank"
+              },
+              {
+                "ref": "Cutopia/Barn/Barn (before)/Barn (before): Butter/Barn (before): Butter"
+              }
+            ],
+            "children": [
+              {
+                "name": "Barn (before): Fertilizer",
+                "sections": [
+                  {
+                    "name": "Barn (before): Fertilizer",
+                    "access_rules": [
+                      "GoldenWateringCan"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Barn (before)",
+                    "shape": "sharp",
+                    "x": 160,
+                    "y": 150
+                  }
+                ]
+              },
+              {
+                "name": "Barn (before): Churnatron Crank",
+                "sections": [
+                  {
+                    "name": "Barn (before): Churnatron Crank",
+                    "access_rules": [
+                      "Magnet"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Barn (before)",
+                    "shape": "sharp",
+                    "x": 350,
+                    "y": 150
+                  }
+                ]
+              },
+              {
+                "name": "Barn (before): Butter",
+                "sections": [
+                  {
+                    "name": "Barn (before): Butter",
+                    "access_rules": [
+                      "ChurnatronCrank"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Barn (before)",
+                    "shape": "sharp",
+                    "x": 540,
+                    "y": 150
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Barn (after)",
+            "sections": [
+              {
+                "ref": "Cutopia/Barn/Barn (after)/Barn (after): Weedkiller/Barn (after): Weedkiller"
+              },
+              {
+                "ref": "Cutopia/Barn/Barn (after)/Barn (after): Barn Glue/Barn (after): Barn Glue"
+              }
+            ],
+            "children": [
+              {
+                "name": "Barn (after): Weedkiller",
+                "sections": [
+                  {
+                    "name": "Barn (after): Weedkiller",
+                    "access_rules": [
+                      "GoldenWateringCan"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Barn (after)",
+                    "shape": "sharp",
+                    "x": 160,
+                    "y": 150
+                  }
+                ]
+              },
+              {
+                "name": "Barn (after): Barn Glue",
+                "sections": [
+                  {
+                    "name": "Barn (after): Barn Glue",
+                    "access_rules": [
+                      "VultureFeather"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Barn (after)",
+                    "shape": "sharp",
+                    "x": 350,
+                    "y": 150
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Forest",
+        "sections": [
+          {
+            "ref": "Cutopia/Forest/Forest: Nuts/Forest: Nuts"
+          },
+          {
+            "ref": "Cutopia/Forest/Forest: Pepper/Forest: Pepper"
+          }
+        ],
+        "children": [
+          {
+            "name": "Forest: Nuts",
+            "sections": [
+              {
+                "name": "Forest: Nuts",
+                "access_rules": [
+                  "StuffedCat, BarnGlue, PianoKeys, CottonCandy, WACMEJumpingBeans"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Forest",
+                "shape": "sharp",
+                "x": 194,
+                "y": 174
+              }
+            ]
+          },
+          {
+            "name": "Forest: Pepper",
+            "sections": [
+              {
+                "name": "Forest: Pepper",
+                "access_rules": [
+                  "GoldenWateringCan, Weedkiller"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Forest",
+                "shape": "sharp",
+                "x": 163,
+                "y": 464
+              }
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 663,
+            "y": 626
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Zanydu",
+    "children": [
+      {
+        "name": "Outhouse",
+        "sections": [
+          {
+            "ref": "Zanydu/Outhouse/Outhouse: Sole Trophy/Outhouse: Sole Trophy"
+          }
+        ],
+        "children": [
+          {
+            "name": "Outhouse: Sole Trophy",
+            "sections": [
+              {
+                "name": "Outhouse: Sole Trophy",
+                "access_rules": [
+                  "Mouse, Fertilizer, RedHerring, Plunger",
+                  "PortableHole, RedHerring, Plunger"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Outhouse",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 662,
+            "y": 383
+          }
+        ]
+      },
+      {
+        "name": "Mountains Overlook",
+        "sections": [
+          {
+            "ref": "Zanydu/Mountains Overlook/Mountains Overlook: Vulture Feather/Mountains Overlook: Vulture Feather"
+          },
+          {
+            "ref": "Zanydu/Mountains Overlook/Mountains Overlook: Arrow Sign/Mountains Overlook: Arrow Sign"
+          }
+        ],
+        "children": [
+          {
+            "name": "Mountains Overlook: Vulture Feather",
+            "sections": [
+              {
+                "name": "Mountains Overlook: Vulture Feather",
+                "access_rules": [
+                  "Mouse, Fertilizer, HunkOfMeat, Weedkiller",
+                  "PortableHole, HunkOfMeat, Weedkiller"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Mountains Overlook",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "name": "Mountains Overlook: Arrow Sign",
+            "sections": [
+              {
+                "name": "Mountains Overlook: Arrow Sign",
+                "access_rules": [
+                  "Mouse, Fertilizer, HunkOfMeat, Weedkiller",
+                  "PortableHole, HunkOfMeat, Weedkiller"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Mountains Overlook",
+                "shape": "sharp",
+                "x": 350,
+                "y": 150
+              }
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 633,
+            "y": 327
+          }
+        ]
+      },
+      {
+        "name": "WACME",
+        "sections": [
+          {
+            "ref": "Zanydu/WACME/WACME: Magnet/WACME: Magnet"
+          },
+          {
+            "ref": "Zanydu/WACME/WACME: Mallet/WACME: Mallet"
+          },
+          {
+            "ref": "Zanydu/WACME/WACME: Rubber Glove/WACME: Rubber Glove"
+          },
+          {
+            "ref": "Zanydu/WACME/WACME: Stars/WACME: Stars"
+          }
+        ],
+        "children": [
+          {
+            "name": "WACME: Magnet",
+            "sections": [
+              {
+                "name": "WACME: Magnet",
+                "access_rules": [
+                  "Mouse, Fertilizer, WACMEJumpingBeans",
+                  "PortableHole, WACMEJumpingBeans"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "WACME",
+                "shape": "sharp",
+                "x": 865,
+                "y": 501
+              }
+            ]
+          },
+          {
+            "name": "WACME: Mallet",
+            "sections": [
+              {
+                "name": "WACME: Mallet",
+                "access_rules": [
+                  "Mouse, Fertilizer, WACMEJumpingBeans",
+                  "PortableHole, WACMEJumpingBeans"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "WACME",
+                "shape": "sharp",
+                "x": 869,
+                "y": 456
+              }
+            ]
+          },
+          {
+            "name": "WACME: Rubber Glove",
+            "sections": [
+              {
+                "name": "WACME: Rubber Glove",
+                "access_rules": [
+                  "Mouse, Fertilizer, WACMEJumpingBeans",
+                  "PortableHole, WACMEJumpingBeans"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "WACME",
+                "shape": "sharp",
+                "x": 870,
+                "y": 408
+              }
+            ]
+          },
+          {
+            "name": "WACME: Stars",
+            "sections": [
+              {
+                "name": "WACME: Stars",
+                "access_rules": [
+                  "Mouse, Fertilizer",
+                  "PortableHole"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "WACME",
+                "shape": "sharp",
+                "x": 534,
+                "y": 573
+              }
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 709,
+            "y": 381
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "The Malevolands",
+    "children": [
+      {
+        "name": "B.B. Wolf's Den",
+        "sections": [
+          {
+            "ref": "The Malevolands/B.B. Wolf's Den/B.B. Wolf's Den: Bread Roll/B.B. Wolf's Den: Bread Roll"
+          },
+          {
+            "ref": "The Malevolands/B.B. Wolf's Den/B.B. Wolf's Den: Spit/B.B. Wolf's Den: Spit"
+          },
+          {
+            "ref": "The Malevolands/B.B. Wolf's Den/B.B. Wolf's Den: Squirrel Mating Guide Book/B.B. Wolf's Den: Squirrel Mating Guide Book"
+          },
+          {
+            "ref": "The Malevolands/B.B. Wolf's Den/B.B. Wolf's Den: Popcorn/B.B. Wolf's Den: Popcorn"
+          }
+        ],
+        "children": [
+          {
+            "name": "B.B. Wolf's Den: Bread Roll",
+            "sections": [
+              {
+                "name": "B.B. Wolf's Den: Bread Roll",
+                "access_rules": [
+                  "WineBottle, BreadDough"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "B.B. Wolf's Den",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "name": "B.B. Wolf's Den: Spit",
+            "sections": [
+              {
+                "name": "B.B. Wolf's Den: Spit",
+                "access_rules": [
+                  "WineBottle"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "B.B. Wolf's Den",
+                "shape": "sharp",
+                "x": 350,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "name": "B.B. Wolf's Den: Squirrel Mating Guide Book",
+            "sections": [
+              {
+                "name": "B.B. Wolf's Den: Squirrel Mating Guide Book",
+                "access_rules": [
+                  "WineBottle"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "B.B. Wolf's Den",
+                "shape": "sharp",
+                "x": 540,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "name": "B.B. Wolf's Den: Popcorn",
+            "sections": [
+              {
+                "name": "B.B. Wolf's Den: Popcorn",
+                "access_rules": [
+                  "WineBottle, CornCob"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "B.B. Wolf's Den",
+                "shape": "sharp",
+                "x": 730,
+                "y": 150
+              }
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 552,
+            "y": 688
+          }
+        ]
+      },
+      {
+        "name": "The Malevolands Town",
+        "sections": [
+          {
+            "ref": "The Malevolands/The Malevolands Town/The Malevolands/The Malevolands: Hunk of Meat/The Malevolands: Hunk of Meat"
+          },
+          {
+            "ref": "The Malevolands/The Malevolands Town/Seedy's Bowling/Seedy's Bowling: Golden Bowling Pins/Seedy's Bowling: Golden Bowling Pins"
+          },
+          {
+            "ref": "The Malevolands/The Malevolands Town/Prison/Prison: Ink Pad/Prison: Ink Pad"
+          },
+          {
+            "ref": "The Malevolands/The Malevolands Town/Prison/Prison: Portable Hole/Prison: Portable Hole"
+          },
+          {
+            "ref": "The Malevolands/The Malevolands Town/R&D Workshop/R&D Workshop: Plunger/R&D Workshop: Plunger"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Overworld",
+            "shape": "sharp",
+            "x": 365,
+            "y": 603
+          }
+        ],
+        "children": [
+          {
+            "name": "The Malevolands",
+            "sections": [
+              {
+                "ref": "The Malevolands/The Malevolands Town/The Malevolands/The Malevolands: Hunk of Meat/The Malevolands: Hunk of Meat"
+              }
+            ],
+            "children": [
+              {
+                "name": "The Malevolands: Hunk of Meat",
+                "sections": [
+                  {
+                    "name": "The Malevolands: Hunk of Meat",
+                    "access_rules": [
+                      "WineBottle",
+                      "PortableHole"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "The Malevolands",
+                    "shape": "sharp",
+                    "x": 1233,
+                    "y": 933
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Seedy's Bowling",
+            "sections": [
+              {
+                "ref": "The Malevolands/The Malevolands Town/Seedy's Bowling/Seedy's Bowling: Golden Bowling Pins/Seedy's Bowling: Golden Bowling Pins"
+              }
+            ],
+            "children": [
+              {
+                "name": "Seedy's Bowling: Golden Bowling Pins",
+                "sections": [
+                  {
+                    "name": "Seedy's Bowling: Golden Bowling Pins",
+                    "access_rules": [
+                      "WineBottle, ScarecrowsCloak, BarnGlue",
+                      "PortableHole, ScarecrowsCloak, BarnGlue"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Seedy's Bowling",
+                    "shape": "sharp",
+                    "x": 291,
+                    "y": 650
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Prison",
+            "sections": [
+              {
+                "ref": "The Malevolands/The Malevolands Town/Prison/Prison: Ink Pad/Prison: Ink Pad"
+              },
+              {
+                "ref": "The Malevolands/The Malevolands Town/Prison/Prison: Portable Hole/Prison: Portable Hole"
+              }
+            ],
+            "children": [
+              {
+                "name": "Prison: Ink Pad",
+                "sections": [
+                  {
+                    "name": "Prison: Ink Pad",
+                    "access_rules": [
+                      "WineBottle",
+                      "PortableHole"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Prison",
+                    "shape": "sharp",
+                    "x": 160,
+                    "y": 150
+                  }
+                ]
+              },
+              {
+                "name": "Prison: Portable Hole",
+                "sections": [
+                  {
+                    "name": "Prison: Portable Hole",
+                    "access_rules": [
+                      "WineBottle",
+                      "PortableHole"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "Prison",
+                    "shape": "sharp",
+                    "x": 350,
+                    "y": 150
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "R&D Workshop",
+            "sections": [
+              {
+                "ref": "The Malevolands/The Malevolands Town/R&D Workshop/R&D Workshop: Plunger/R&D Workshop: Plunger"
+              }
+            ],
+            "children": [
+              {
+                "name": "R&D Workshop: Plunger",
+                "sections": [
+                  {
+                    "name": "R&D Workshop: Plunger",
+                    "access_rules": [
+                      "WineBottle, EnigmaBookOfInsolublePuzzles",
+                      "PortableHole, EnigmaBookOfInsolublePuzzles"
+                    ],
+                    "item_count": 1
+                  }
+                ],
+                "map_locations": [
+                  {
+                    "map": "R&D Workshop",
+                    "shape": "sharp",
+                    "x": 160,
+                    "y": 150
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Count Nefarious Castle",
+    "sections": [
+      {
+        "ref": "Count Nefarious Castle/Dungeon Cell/Dungeon Cell: Prison Mat/Dungeon Cell: Prison Mat"
+      },
+      {
+        "ref": "Count Nefarious Castle/Dungeon Cell/Dungeon Cell: Cell Key/Dungeon Cell: Cell Key"
+      },
+      {
+        "ref": "Count Nefarious Castle/Dungeon Cell/Dungeon Cell: Crystal Shard (Yellow)/Dungeon Cell: Crystal Shard (Yellow)"
+      },
+      {
+        "ref": "Count Nefarious Castle/Castle 1st Floor Landing/Castle 1st Floor Landing: Treasure Chest Key/Castle 1st Floor Landing: Treasure Chest Key"
+      },
+      {
+        "ref": "Count Nefarious Castle/Castle 2nd Floor Landing/Castle 2nd Floor Landing: Crystal Shard (Green)/Castle 2nd Floor Landing: Crystal Shard (Green)"
+      },
+      {
+        "ref": "Count Nefarious Castle/Castle 2nd Floor Landing/Castle 2nd Floor Landing: Crystal Shard (Blue)/Castle 2nd Floor Landing: Crystal Shard (Blue)"
+      },
+      {
+        "ref": "Count Nefarious Castle/Bathroom/Bathroom: Chloroform Wipes/Bathroom: Chloroform Wipes"
+      },
+      {
+        "ref": "Count Nefarious Castle/Spike's Room/Spike's Room: Party Balloon/Spike's Room: Party Balloon"
+      },
+      {
+        "ref": "Count Nefarious Castle/Spike's Room/Spike's Room: Cotter Pin/Spike's Room: Cotter Pin"
+      },
+      {
+        "ref": "Count Nefarious Castle/Armory/Armory: Crystal Shard (Red)/Armory: Crystal Shard (Red)"
+      },
+      {
+        "ref": "Count Nefarious Castle/Armory/Armory: Stick of TNT/Armory: Stick of TNT"
+      },
+      {
+        "ref": "Count Nefarious Castle/Kitchen/Kitchen: Roast Turkey/Kitchen: Roast Turkey"
+      },
+      {
+        "ref": "Count Nefarious Castle/Rec Room/Rec Room: Pool Cue/Rec Room: Pool Cue"
+      },
+      {
+        "ref": "Count Nefarious Castle/Knight's Hall/Knight's Hall: Knight's Gauntlet/Knight's Hall: Knight's Gauntlet"
+      },
+      {
+        "ref": "Count Nefarious Castle/Study Room/Study Room: Shades/Study Room: Shades"
+      },
+      {
+        "ref": "Count Nefarious Castle/Control Room/Control Room: Warp Device/Control Room: Warp Device"
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Overworld",
+        "shape": "sharp",
+        "x": 68,
+        "y": 625
+      }
+    ],
+    "children": [
+      {
+        "name": "Dungeon Cell",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Dungeon Cell/Dungeon Cell: Prison Mat/Dungeon Cell: Prison Mat"
+          },
+          {
+            "ref": "Count Nefarious Castle/Dungeon Cell/Dungeon Cell: Cell Key/Dungeon Cell: Cell Key"
+          },
+          {
+            "ref": "Count Nefarious Castle/Dungeon Cell/Dungeon Cell: Crystal Shard (Yellow)/Dungeon Cell: Crystal Shard (Yellow)"
+          }
+        ],
+        "children": [
+          {
+            "name": "Dungeon Cell: Prison Mat",
+            "sections": [
+              {
+                "name": "Dungeon Cell: Prison Mat",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Dungeon Cell",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "name": "Dungeon Cell: Cell Key",
+            "sections": [
+              {
+                "name": "Dungeon Cell: Cell Key",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Dungeon Cell",
+                "shape": "sharp",
+                "x": 350,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "name": "Dungeon Cell: Crystal Shard (Yellow)",
+            "sections": [
+              {
+                "name": "Dungeon Cell: Crystal Shard (Yellow)",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Dungeon Cell",
+                "shape": "sharp",
+                "x": 540,
+                "y": 150
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Castle 1st Floor Landing",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Castle 1st Floor Landing/Castle 1st Floor Landing: Treasure Chest Key/Castle 1st Floor Landing: Treasure Chest Key"
+          }
+        ],
+        "children": [
+          {
+            "name": "Castle 1st Floor Landing: Treasure Chest Key",
+            "sections": [
+              {
+                "name": "Castle 1st Floor Landing: Treasure Chest Key",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Castle 1st Floor Landing",
+                "shape": "sharp",
+                "x": 331,
+                "y": 718
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Castle 2nd Floor Landing",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Castle 2nd Floor Landing/Castle 2nd Floor Landing: Crystal Shard (Green)/Castle 2nd Floor Landing: Crystal Shard (Green)"
+          },
+          {
+            "ref": "Count Nefarious Castle/Castle 2nd Floor Landing/Castle 2nd Floor Landing: Crystal Shard (Blue)/Castle 2nd Floor Landing: Crystal Shard (Blue)"
+          }
+        ],
+        "children": [
+          {
+            "name": "Castle 2nd Floor Landing: Crystal Shard (Green)",
+            "sections": [
+              {
+                "name": "Castle 2nd Floor Landing: Crystal Shard (Green)",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Castle 2nd Floor Landing",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "name": "Castle 2nd Floor Landing: Crystal Shard (Blue)",
+            "sections": [
+              {
+                "name": "Castle 2nd Floor Landing: Crystal Shard (Blue)",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Castle 2nd Floor Landing",
+                "shape": "sharp",
+                "x": 350,
+                "y": 150
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bathroom",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Bathroom/Bathroom: Chloroform Wipes/Bathroom: Chloroform Wipes"
+          }
+        ],
+        "children": [
+          {
+            "name": "Bathroom: Chloroform Wipes",
+            "sections": [
+              {
+                "name": "Bathroom: Chloroform Wipes",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Bathroom",
+                "shape": "sharp",
+                "x": 939,
+                "y": 234
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spike's Room",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Spike's Room/Spike's Room: Party Balloon/Spike's Room: Party Balloon"
+          },
+          {
+            "ref": "Count Nefarious Castle/Spike's Room/Spike's Room: Cotter Pin/Spike's Room: Cotter Pin"
+          }
+        ],
+        "children": [
+          {
+            "name": "Spike's Room: Party Balloon",
+            "sections": [
+              {
+                "name": "Spike's Room: Party Balloon",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll, ChloroformWipes"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Spike's Room",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "name": "Spike's Room: Cotter Pin",
+            "sections": [
+              {
+                "name": "Spike's Room: Cotter Pin",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll, ChloroformWipes"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Spike's Room",
+                "shape": "sharp",
+                "x": 350,
+                "y": 150
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Armory",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Armory/Armory: Crystal Shard (Red)/Armory: Crystal Shard (Red)"
+          },
+          {
+            "ref": "Count Nefarious Castle/Armory/Armory: Stick of TNT/Armory: Stick of TNT"
+          }
+        ],
+        "children": [
+          {
+            "name": "Armory: Crystal Shard (Red)",
+            "sections": [
+              {
+                "name": "Armory: Crystal Shard (Red)",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Armory",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "name": "Armory: Stick of TNT",
+            "sections": [
+              {
+                "name": "Armory: Stick of TNT",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Armory",
+                "shape": "sharp",
+                "x": 350,
+                "y": 150
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kitchen",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Kitchen/Kitchen: Roast Turkey/Kitchen: Roast Turkey"
+          }
+        ],
+        "children": [
+          {
+            "name": "Kitchen: Roast Turkey",
+            "sections": [
+              {
+                "name": "Kitchen: Roast Turkey",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Kitchen",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rec Room",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Rec Room/Rec Room: Pool Cue/Rec Room: Pool Cue"
+          }
+        ],
+        "children": [
+          {
+            "name": "Rec Room: Pool Cue",
+            "sections": [
+              {
+                "name": "Rec Room: Pool Cue",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Rec Room",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Knight's Hall",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Knight's Hall/Knight's Hall: Knight's Gauntlet/Knight's Hall: Knight's Gauntlet"
+          }
+        ],
+        "children": [
+          {
+            "name": "Knight's Hall: Knight's Gauntlet",
+            "sections": [
+              {
+                "name": "Knight's Hall: Knight's Gauntlet",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Knight's Hall",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Study Room",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Study Room/Study Room: Shades/Study Room: Shades"
+          }
+        ],
+        "children": [
+          {
+            "name": "Study Room: Shades",
+            "sections": [
+              {
+                "name": "Study Room: Shades",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Study Room",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Control Room",
+        "sections": [
+          {
+            "ref": "Count Nefarious Castle/Control Room/Control Room: Warp Device/Control Room: Warp Device"
+          }
+        ],
+        "children": [
+          {
+            "name": "Control Room: Warp Device",
+            "sections": [
+              {
+                "name": "Control Room: Warp Device",
+                "access_rules": [
+                  "ScarecrowsCloak, Stars, SoleTrophy, Bells, Spit, GoldenBowlingPins, Nuts, GoldChain, ArrowSign, Pepper, BreadRoll"
+                ],
+                "item_count": 1
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "Control Room",
+                "shape": "sharp",
+                "x": 160,
+                "y": 150
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 ]
